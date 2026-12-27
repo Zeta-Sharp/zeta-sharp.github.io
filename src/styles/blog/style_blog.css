@@ -98,6 +98,32 @@ table {
     }
 }
 
+.horizontal-box {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 20px;
+    background-color: var(--clr-overlay);
+
+    >* {
+        flex-shrink: 0;
+        max-width: 80%;
+        margin: 0 !important;
+    }
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .horizontal-box {
+        gap: 8px;
+    }
+}
+
 /* article meta styles */
 
 .meta {

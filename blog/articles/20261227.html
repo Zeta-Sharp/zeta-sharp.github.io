@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+
+<head>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="description" content="This is a blog page of Ζ#. Look back photos posted in 2026.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#cfe2f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#073763" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="2026 Posted photos + α　recap (second half) - Ζ# Blog">
+  <meta property="og:description" content="This is a blog page of Ζ#. Look back photos posted in 2026.">
+  
+  <meta property="og:image" content="https://zeta-sharp.github.io/src/assets/zeta_sharp/OG_blog.png">
+  <meta property="og:url" content="https://zeta-sharp.github.io/">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026 Posted photos + α　recap (second half) - Ζ# Blog">
+  <meta name="twitter:site" content="@Zeta_Sharp">
+  <meta name="twitter:creator" content="@Zeta_Sharp">
+  <title>2026 Posted photos + α　recap (second half) - Ζ# Blog</title>
+  <link rel="icon" href="/src/assets/zeta_sharp/zeta-sharp-icon.svg">
+  <link rel="apple-touch-icon" href="/src/assets/zeta_sharp/zeta-sharp-icon.svg">
+  <link rel="author" href="/humans.txt">
+  <link rel="stylesheet" href="/src/styles/style_common.css">
+  <link rel="stylesheet" href="/src/styles/blog/style_blog.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/dompurify@3.4.14/dist/purify.min.js"></script>
+  <script defer src="/src/scripts/extensions/extensions_manager.js"></script>
+  <script defer src="/src/scripts/blog/script_blog_articles.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+</head>
+
+<body x-data="blogArticlePage()" x-init="init()" @popstate.window="syncFromUrl()">
+  <header @click.outside="open = false">
+    <img src="/src/assets/zeta_sharp/zeta-sharp-icon.svg" alt="Zeta-Sharp Icon" class="icon"
+      @click="open = false; goToBlog()">
+    <span class="header-text" @click="open = false; goToBlog()">Blog</span>
+    <div class="header-buttons" :class="{ 'is-open': open }">
+      <nav class="scroll-buttons">
+        <button type="button" class="profile-button" @click="open = false; goToProfile()">Profile</button>
+        <button type="button" class="blog-button" @click="open = false; goToBlog()">Blog</button>
+      </nav>
+      <div class="language-buttons">
+        <button type="button" class="language-button-icon" aria-label="Change language"
+          @click="toggleLanguage()"></button>
+        <button type="button" class="language-button" @click="toggleLanguage()"
+          x-text="lang === 'ja' ? '日→En Switch to English' : 'En→日 日本語に切り替え'">
+          En→日 日本語に切り替え
+        </button>
+      </div>
+    </div>
+    <button type="button" class="hamburger-button" aria-label="Menu" @click="open = !open" :class="{ 'is-open': open }">
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </header>
+
+  <main>
+    <article>
+      <header>
+        <h1 x-text="texts?.title?.[lang] ?? $el.innerText">
+          2026 Posted photos + α　recap (second half)
+        </h1>
+        <div class="meta">
+          <time datetime="2026-12-27">2026-12-27</time>
+          <ul class="tags">
+            
+            <li class="tag"><span>stationery</span></li>
+            
+          </ul>
+        </div>
+      </header>
+
+      <div class="article-body" x-html="texts?.content?.[lang] ?? $el.innerHTML">
+        <p>
+ Sorry, this article hasn't been translated yet. Please translate this by yourself, or check back again later...
+</p>
+<p>
+ 上半期は
+ <a href="https://zeta-sharp.github.io/blog/articles/20261222.html">
+  こちら
+ </a>
+</p>
+<p>
+ 前回に引き続き、御託は不要。いざ。
+</p>
+<p>
+ サボりの跡になりそうだな&hellip;
+</p>
+<div class="toc-container">
+ <div class="toc-button">
+  <h2>
+   目次
+  </h2>
+  <span>
+   ▲
+  </span>
+ </div>
+ <nav class="toc-nav">
+  <ul>
+   <li>
+    <a href="#0703">
+     7月3日
+    </a>
+   </li>
+   <li>
+    <a href="#0729">
+     7月29日
+    </a>
+   </li>
+   <li>
+    <a href="#0807">
+     8月7日
+    </a>
+   </li>
+   <li>
+    <a href="#0810">
+     8月10日
+    </a>
+   </li>
+   <li>
+    <a href="#0904">
+     9月4日
+    </a>
+   </li>
+   <li>
+    <a href="#1001">
+     10月1日
+    </a>
+   </li>
+   <li>
+    <a href="#1012">
+     10月12日
+    </a>
+   </li>
+   <li>
+    <a href="#1018">
+     10月18日
+    </a>
+   </li>
+   <li>
+    <a href="#1104">
+     11月04日
+    </a>
+   </li>
+   <li>
+    <a href="#1120">
+     11月20日
+    </a>
+   </li>
+   <li>
+    <a href="#1123">
+     11月23日
+    </a>
+   </li>
+   <li>
+    <a href="#1201">
+     12月01日
+    </a>
+   </li>
+   <li>
+    <a href="#1213">
+     12月13日
+    </a>
+   </li>
+   <li>
+    <a href="#1221">
+     12月21日
+    </a>
+   </li>
+   <li>
+    <a href="#conclusion">
+     まとめ
+    </a>
+   </li>
+  </ul>
+ </nav>
+</div>
+<section id="0703">
+ <h2>
+  7月3日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   多分、テストに持ち込めない
+   <br/>
+   <br/>
+   TROIKA construction
+   <br/>
+   <br/>
+   1本に5機能入ったマルチツールペン。
+   <br/>
+   1. 縮尺定規
+   <br/>
+   2. タッチペン
+   <br/>
+   3. +-ドライバー(タッチペン部引き抜き)
+   <br/>
+   4. 水準器
+   <br/>
+   5. ボールペン
+   <br/>
+   <br/>
+   個人的に、このゴツい見た目でD1規格なのがちょっと難点かも&hellip;
+   <br/>
+   そこは機能との兼ね合いなんだろうな
+   <a href="https://x.com/hashtag/stationery?src=hash&amp;ref_src=twsrc%5Etfw">
+    #stationery
+   </a>
+   <a href="https://t.co/ZcAHBcezY6">
+    pic.twitter.com/ZcAHBcezY6
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2072921949530096030?ref_src=twsrc%5Etfw">
+   July 3, 2026
+  </a>
+ </blockquote>
+ <p>
+  はじめてのマルチツールペン、TROIKA construction。
+ </p>
+ <p>
+  ゴツい。なのにリフィルはD1規格という、なんと言うか&hellip;見掛け倒しというか&hellip;。こういうツールが必要になるときって、上向き筆記もするだろうから加圧とかも欲しいだろうし、インクタンクも大きめが欲しいだろうに&hellip;。
+ </p>
+</section>
+<section id="0729">
+ <h2>
+  7月29日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="en">
+   Reload
+   <a href="https://t.co/FzAgCvnOuQ">
+    pic.twitter.com/FzAgCvnOuQ
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2082381369423081920?ref_src=twsrc%5Etfw">
+   July 29, 2026
+  </a>
+ </blockquote>
+ <p>
+  インクを使い切った万年筆の洗浄。定期的なメンテナンスとして、欠かせない。
+ </p>
+ <p>
+  僕の洗浄周期としては、同一のインクだったとしてもだいたい1か月おきに洗っている。前回吸入の投稿が6月23日だから、このタイミングでもだいたい1か月。
+ </p>
+ <p>
+  洗浄には、輪切りにしたペットボトルの底がいい感じにフィットする気がする。固定の器と買うにはちょっと周期が長いし、何より繰り返し使い続けているとインクで容器が微妙に染まってきてしまう。その点、ペットボトルなら捨てやすい。
+ </p>
+</section>
+<section id="0807">
+ <h2>
+  8月7日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   実は買ってたやつ2本
+   <a href="https://t.co/zZ9RjGoKOd">
+    pic.twitter.com/zZ9RjGoKOd
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2085706904760996152?ref_src=twsrc%5Etfw">
+   August 7, 2026
+  </a>
+ </blockquote>
+ <p>
+  Floatuneと、Juice+の限定色。特にコメントすることも無くといったところかな。
+ </p>
+ <p>
+  100~200円帯のボールペンでも、きちんと拘られた個性あるラインナップがじわじわと増えている気がする。沼の入り口が広がったのはいいことだ。ぜひそこから入って沈んできて欲しい。
+ </p>
+</section>
+<section id="0810">
+ <h2>
+  8月10日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="zxx">
+   <a href="https://t.co/8fVO9acqZH">
+    pic.twitter.com/8fVO9acqZH
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2086655972534362579?ref_src=twsrc%5Etfw">
+   August 10, 2026
+  </a>
+ </blockquote>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="zxx">
+   <a href="https://t.co/Yi5ehfqj5G">
+    pic.twitter.com/Yi5ehfqj5G
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2086661787626381569?ref_src=twsrc%5Etfw">
+   August 10, 2026
+  </a>
+ </blockquote>
+ <p>
+  夏休み中、ちょっと用事で東京行っていたときの帰り。
+ </p>
+ <p>
+  もうちょっと&hellip;こう、流し撮りみたいなのを習得したい。
+ </p>
+ <p>
+  ちなむと、この近辺の乗り換えはマップアプリ無しでもほぼ勘で動ける。乗り換え案内が無くてもだいたいなんとかなるぐらいの本数の暴力。流石都内。
+ </p>
+</section>
+<section id="0904">
+ <h2>
+  9月4日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="zxx">
+   <a href="https://t.co/fZxWUVCVCF">
+    pic.twitter.com/fZxWUVCVCF
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2095770323648233472?ref_src=twsrc%5Etfw">
+   September 4, 2026
+  </a>
+ </blockquote>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   福岡市地下鉄大濠公園駅近く
+   <br/>
+   Linde CARTONNAGE
+   <br/>
+   <br/>
+   こだわりを感じる落ち着いた内装に、見たことのないインクが並ぶ。
+   <br/>
+   用事のついでで立ち寄ったけど、店主さんとお話ししていると時間が溶けるので、余裕を持って訪問するのがオススメ。
+   <br/>
+   もっとインクもノートもじっくり見たかった&hellip;
+   <a href="https://t.co/qYMl4FW9yQ">
+    pic.twitter.com/qYMl4FW9yQ
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2095781590022709567?ref_src=twsrc%5Etfw">
+   September 4, 2026
+  </a>
+ </blockquote>
+ <p>
+  これも用事のついで。ちょっと時間があったので、寄ったところ。地下鉄を降りてお濠の脇を歩いていくと見えてくる、こじんまりとしたお店 Linde CARTONNAGE。
+ </p>
+ <p>
+  店主さんが本当にいい人で、珍しいインクが色々と、オリジナルノート、特性のガラスペンと拘り、選び抜かれた品々が並ぶ。あの人は間違いなく沼の住人だと思う。ぜひ一度は訪れてみてほしい。
+ </p>
+</section>
+<section id="1001">
+ <h2>
+  10月1日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="en">
+   to where the arrow indicates
+   <a href="https://t.co/fr8bnQCuEw">
+    pic.twitter.com/fr8bnQCuEw
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2105573474328547388?ref_src=twsrc%5Etfw">
+   October 1, 2026
+  </a>
+ </blockquote>
+ <p>
+  to where the arrow indicates. 矢印が指し示すその先へ。
+ </p>
+ <p>
+  Parkerの矢羽クリップは、「未知への挑戦や新たな可能性を探し求め、志を抱く人々の道しるべでありたい」というメッセージ。これがCampus&times;Rollbahnコラボモデルの表紙と合いそうだと思って合わせてみた構図。
+ </p>
+</section>
+<section id="1012">
+ <h2>
+  10月12日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   メイン筆箱の定規、更新
+   <a href="https://t.co/9bTEiXSA4C">
+    pic.twitter.com/9bTEiXSA4C
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2109541601718476874?ref_src=twsrc%5Etfw">
+   October 12, 2026
+  </a>
+ </blockquote>
+ <p>
+  共栄プラスチックのkiwami定規の新色、瑠璃。白黒筆箱の時に色違いを買ってからというもの、質感や出来の良さに一目置いていた定規。まぁ、その代わりに値段はそこそこするんだけど&hellip;
+ </p>
+ <p>
+  表面仕上げの違いからちょっと不都合はあったけど、まぁ許容しながら今も使っている。
+ </p>
+</section>
+<section id="1018">
+ <h2>
+  10月18日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="fr">
+   Noir
+   <a href="https://t.co/oi5ZDiQtEb">
+    pic.twitter.com/oi5ZDiQtEb
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2111667566473081052?ref_src=twsrc%5Etfw">
+   October 18, 2026
+  </a>
+ </blockquote>
+ <p>
+  文房具界隈民から一定の支持を得ている黒。
+ </p>
+ <p>
+  講義をいろいろ受けて、レジュメが溜まる問題に直面して背景になっているポケットホルダーを導入してみた。結果としては現状満足。収容枚数も多く、講義毎に仕分けもできて、とても快適。
+ </p>
+ <p>
+  ただ&hellip;「黒」の撮影はいろいろ難しいことも分かった。黒って、上にちょっとした埃が載るだけで乱反射して目立ってしまうし、絶妙に均一な漆黒にならず部分部分で質感の差が出てしまう。実は、この写真は口金の「銀色」の質感にも気を付けているんだけど、それよりも細々とした埃が移り込んで目立ってしまう。
+ </p>
+ <p>
+  難しい。とても悔しい。
+ </p>
+</section>
+<section id="1104">
+ <h2>
+  11月4日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   万年筆を洗っている最中の、揺らめくインクからしか得られない栄養がある
+   <a href="https://t.co/edGBk1Neev">
+    pic.twitter.com/edGBk1Neev
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2117855832373432435?ref_src=twsrc%5Etfw">
+   November 4, 2026
+  </a>
+ </blockquote>
+ <p>
+  万年筆洗浄。今度は色彩雫の孔雀を入れてたlightiveを洗っている最中だったかな。
+ </p>
+ <p>
+  ペン先が水に触れた瞬間、ふわっと広がる鮮やかなインクは、何回見ても飽きない。ただ、何回繰り返してもうっすら色がついた水が延々と出てくるのだけは勘弁&hellip;
+ </p>
+</section>
+<section id="1120">
+ <h2>
+  11月20日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   &hellip;衝動買いしたが、何に使おう
+   <a href="https://t.co/Ui61hzDZXN">
+    pic.twitter.com/Ui61hzDZXN
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2123676328713138416?ref_src=twsrc%5Etfw">
+   November 20, 2026
+  </a>
+ </blockquote>
+ <p>
+  理系なら誰もが知る、キムワイプ。生協で売っているのを見つけて思わず買ってしまった。
+ </p>
+ <p>
+  現在は軽い掃除や、吸入後の余分なインクの拭き取りなんかで活躍してもらっている。濡れてもしっかり強度があり、細かく砕けたり繊維が残ったりしない。日常生活でも優秀な紙だった。
+ </p>
+</section>
+<section id="1123">
+ <h2>
+  11月23日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   20周年を祝して
+   <a href="https://t.co/6WroEuStPP">
+    pic.twitter.com/6WroEuStPP
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2124706591006134759?ref_src=twsrc%5Etfw">
+   November 23, 2026
+  </a>
+ </blockquote>
+ <p>
+  ジェットストリーム20周年記念限定色。他に抹茶あずき色、カフェラテ色、いちごミルク色があったっけな。
+ </p>
+ <p>
+  特に何か考えが無ければ無彩色やネイビーに寄ってしまう自分としては、なかなか手が出にくい色が並ぶ&hellip;。
+ </p>
+ <p>
+  あの軸のデザイン・形状、本当によくできている。一目でジェットストリームだと分かる、あの流れるようなボディと透明部分。カラフルなバリエーションがあれど、形状さえ押さえていればちゃんと判別できる、軸の形状。20年も売れ続けて受け入れられてきた、完成されたデザインだと思う。
+ </p>
+</section>
+<section id="1201">
+ <h2>
+  12月1日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   綺麗に染まる
+   <a href="https://t.co/GchBkn9LRG">
+    pic.twitter.com/GchBkn9LRG
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2127672087271936480?ref_src=twsrc%5Etfw">
+   December 1, 2026
+  </a>
+ </blockquote>
+ <p>
+  いよいよ年の瀬、12月。トップバッターはセリアの万年筆&times;HerbinのDiabolo menthe。
+ </p>
+ <p>
+  セリアの万年筆、100円で本体だけに飽き足らずコンバーターまで付いてくるのは、本当にコスパが壊れてる。
+ </p>
+ <p>
+  ニブはガチガチでしならない、普通の鉄ペン。そして最大の特徴が、グリップからペン芯まで透明であること。そのおかげで、インクを入れると写真のように綺麗に染まる。
+ </p>
+ <p>
+  安価なので、いろいろ気にせずインク遊びができる点もgood。
+ </p>
+</section>
+<section id="1213">
+ <h2>
+  12月13日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   やっと出会えた
+   <br/>
+   トンボ鉛筆 FUMI ボールペン 限定色ナイトタイズ
+   <br/>
+   <br/>
+   シャーペンを見送って待たされていたこと、海水由来の新素材の軸ということもあって、ワクワク感がすごい。
+   <br/>
+   <br/>
+   &hellip;ちょっと実用したら、記事にするかも？
+   <a href="https://t.co/aVjb15xdzR">
+    pic.twitter.com/aVjb15xdzR
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2132073111482994980?ref_src=twsrc%5Etfw">
+   December 13, 2026
+  </a>
+ </blockquote>
+ <p>
+  有言実行シリーズ。「ボールペンに期待して」と言ってしまった手前、これは買うしかない。発売された限定色が好みに合っているなら、なおさら。
+ </p>
+ <p>
+  詳しくは個別の記事を書こうかな。
+ </p>
+</section>
+<section id="1221">
+ <h2>
+  12月21日
+ </h2>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   忘年筆 Lightive Inspiration Sparks 火花
+   <br/>
+   <br/>
+   &hellip;と、買う予定のなかったインク。
+   <br/>
+   店頭で見た時、閃光も写真よりずっと綺麗で、しばらく買うか迷った&hellip;
+   <a href="https://x.com/hashtag/stationery?src=hash&amp;ref_src=twsrc%5Etfw">
+    #stationery
+   </a>
+   <a href="https://t.co/iXwdx5cZk6">
+    pic.twitter.com/iXwdx5cZk6
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2134952532879278291?ref_src=twsrc%5Etfw">
+   December 21, 2026
+  </a>
+ </blockquote>
+ <p>
+  Lightive Inspiration Sparks。「12月発売」と告知があってから、だいぶ待ちわびた気がする。だけど、店頭で実物を見た時の感動は期待以上だった。
+ </p>
+ <p>
+  偏光パール、写真では写らないのよね。実物を見て初めて分かる美しさ。閃光もだいぶいい色してて危なかった。
+ </p>
+ <p>
+  色彩雫の冬柿は、まんま柿だった。
+ </p>
+ <blockquote class="twitter-tweet">
+  <p dir="ltr" lang="ja">
+   なにげに、初の暖色系インク。
+   <br/>
+   思ったよりも10倍「柿」だった
+   <a href="https://t.co/G094iP0hxh">
+    pic.twitter.com/G094iP0hxh
+   </a>
+  </p>
+  &mdash; &Zeta;# tech &amp; stationery (@Zeta_Sharp)
+  <a href="https://x.com/Zeta_Sharp/status/2134954539078050117?ref_src=twsrc%5Etfw">
+   December 21, 2026
+  </a>
+ </blockquote>
+ <p>
+  火花と合わせて使おうと思っていた矢先、あまりにも赤みが強くてちょっと計算が外れた感じがする。もうちょっとピンクみのある、コーラル系のインクと合わせたかった&hellip;
+ </p>
+ <p>
+  ちなみに、インクを吸っているティッシュのようなものが、まさに先述のキムワイプ。
+ </p>
+</section>
+<section id="conclusion">
+ <h2>
+  まとめ
+ </h2>
+ <p>
+  上半期から続き、読んでくれてありがとうございました。
+ </p>
+ <p>
+  集計の結果、写真付きが上半期が18投稿、下半期が14投稿。単純に6か月で割って、上半期が3投稿/月、下半期が2.3333333333333333&hellip;投稿/月。
+ </p>
+ <p>
+  だいぶ減ってしまったと思っていたが、そこまででもないのかも? 無論、ペースを落とさないことが理想なのだが。
+ </p>
+ <p>
+  特筆すべきブレイキングな事柄が現れなければ、この投稿が今年最後になると思う。
+ </p>
+ <p>
+  それでは、よいお年を。
+ </p>
+</section>
+
+      </div>
+    </article>
+
+    <nav class="article-navigation no-js">
+      <h2 x-text="lang === 'ja' ? '前後記事' : 'Post Navigation'">Post Navigation</h2>
+      <div class="navigation-container">
+        <p class="newer-article" @click="showArticle(newerArticleId)" @pointerenter="prefetchArticle(newerArticleId)"
+          x-show="newerArticleId !== null">
+          ←<br>
+          <span x-text="texts?.newer_article_title?.[lang] ?? 'Newer Article'">
+            Newer Article
+          </span>
+        </p>
+        <p class="older-article" @click="showArticle(olderArticleId)" @pointerenter="prefetchArticle(olderArticleId)"
+          x-show="olderArticleId !== null">
+          <span x-text="texts?.older_article_title?.[lang] ?? 'Older Article'">
+            Older Article
+          </span>
+          <br>→
+        </p>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="footer-navigation">
+    <nav>
+      <h2>Sitemap</h2>
+      <ol>
+        <li>Top: <a href="/">/root</a></li>
+        <li>Blog: <a href="/blog/">/root/blog</a></li>
+        <li>Projects/ <ul>
+            <li>PyProma: <a href="/projects/PyProma/">/root/projects/PyProma</a></li>
+          </ul>
+        </li>
+      </ol>
+    </nav>
+    <p>© 2026 <span aria-label="Zeta-Sharp">Ζ#</span>. Images, Icon copyrights: <a href="/copyrights/">Copyrights</a></p>
+  </footer>
+</body>
+
+</html>

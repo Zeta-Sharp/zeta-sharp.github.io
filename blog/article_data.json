@@ -1,4 +1,20 @@
 {
+    "20261227": {
+        "id": "20261227",
+        "title": {
+            "ja": "今年投稿した写真+αまとめ(2026 下半期)",
+            "en": "2026 Posted photos + α　recap (second half)"
+        },
+        "date": "2026-12-27",
+        "tags": [
+            "stationery"
+        ],
+        "summary": {
+            "ja": "2026年に投稿した写真を振り返る。",
+            "en": "Look back photos posted in 2026."
+        },
+        "translation_file": "articles/20261227.json"
+    },
     "20261222": {
         "id": "20261222",
         "title": {

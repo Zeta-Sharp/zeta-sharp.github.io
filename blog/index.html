@@ -77,6 +77,22 @@
     <h2>Articles:</h2>
     <ul class="articles-list">
       
+      <li data-id="20261227" x-show="isArticleVisible(20261227)" x-collapse>
+        <article>
+          <h3><a href="https://zeta-sharp.github.io/blog/articles/20261227.html"
+              x-text="(lang && articlesData['20261227']?.title[lang]) ?? $el.innerHTML">2026 Posted photos + α　recap (second half)</a></h3>
+          <div class="meta">
+            <time datetime="2026-12-27">2026-12-27</time>
+            <ul class="tags">
+              
+              <li class="tag" :class="{ 'is-active': activeTags.includes('stationery') }"><span>stationery</span></li>
+              
+            </ul>
+          </div>
+          <p class="summary" x-text="(lang && articlesData['20261227']?.summary[lang]) ?? $el.innerHTML">Look back photos posted in 2026.</p>
+        </article>
+      </li>
+      
       <li data-id="20261222" x-show="isArticleVisible(20261222)" x-collapse>
         <article>
           <h3><a href="https://zeta-sharp.github.io/blog/articles/20261222.html"

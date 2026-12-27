@@ -98,6 +98,18 @@ table {
     }
 }
 
+@property --fade-left {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --fade-right {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 8%;
+}
+
 .horizontal-box {
     width: 100%;
     height: auto;
@@ -106,13 +118,26 @@ table {
     flex-wrap: nowrap;
     overflow-x: auto;
     gap: 20px;
-    background-color: var(--clr-overlay);
+
+    --fade-left: 0%;
+    --fade-right: 8%;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, #000 var(--fade-left), #000 100%),
+        linear-gradient(to left, transparent 0%, #000 var(--fade-right), #000 100%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+
+    animation: edge-fade linear both;
+    animation-timeline: scroll(self inline);
+
 
     >* {
         flex-shrink: 0;
         max-width: 80%;
         margin: 0 !important;
     }
+
     &::-webkit-scrollbar {
         display: none;
     }
@@ -121,6 +146,28 @@ table {
 @media (max-width: 768px) {
     .horizontal-box {
         gap: 8px;
+    }
+}
+
+@keyframes edge-fade {
+    0% {
+        --fade-left: 0%;
+        --fade-right: 8%;
+    }
+
+    15% {
+        --fade-left: 8%;
+        --fade-right: 8%;
+    }
+
+    85% {
+        --fade-left: 8%;
+        --fade-right: 8%;
+    }
+
+    100% {
+        --fade-left: 8%;
+        --fade-right: 0%;
     }
 }
 

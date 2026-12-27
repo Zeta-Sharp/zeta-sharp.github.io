@@ -26,6 +26,7 @@ section {
     text-align: center;
     box-sizing: border-box;
     font-size: 2rem;
+    padding: var(--header-height) 0;
 }
 
 /* skill tree section */
